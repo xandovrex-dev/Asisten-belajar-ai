@@ -1,2 +1,2 @@
 # Asisten-belajar-ai
-: “Chatbot asisten belajar berbasis LLM menggunakan Python”
+: “AI-like Physics Bot sederhana berbasis keyword”
